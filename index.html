@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saraswathi Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: white;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px;
+    background: #020617;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #38bdf8;
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.5);
+    margin-bottom: 15px;
+    object-position: top; 
+}
+
+.profile-img:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+header h1 {
+    font-size: 38px;
+}
+
+header p {
+    color: #94a3b8;
+    margin: 10px 0;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #38bdf8;
+    color: black;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #0ea5e9;
+}
+
+/* SECTIONS */
+section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+/* SKILLS */
+.skills span {
+    display: inline-block;
+    background: #1e293b;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 20px;
+}
+
+/* PROJECTS */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+#internship .card {
+    border-left: 4px solid #38bdf8;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+/* CONTACT LINKS */
+#contact a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #020617;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#internship">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    
+</nav>
+
+<!-- HEADER -->
+<header>
+    <img src="profile.jpeg" alt="Saraswathi" class="profile-img">
+    <h1>Saraswathi Kalirajan</h1>
+    <p>Full Stack Developer | FastAPI | React | Docker</p>
+    <a href="saraswathi-resume.pdf" download class="btn">Download Resume</a>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am <strong>Saraswathi</strong>, a Computer Science Engineering student at Coimbatore Institute of Technology with a strong interest in full-stack development, data structures & algorithms, and machine learning.
+        <br><br>
+        I enjoy building scalable backend systems using FastAPI and developing modern web applications with React. Alongside development, I actively work on improving my problem-solving skills through DSA and explore machine learning concepts to build intelligent solutions.
+        <br><br>
+        I am passionate about learning new technologies, solving real-world problems, and continuously improving my technical skills.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>Python</span>
+        <span>FastAPI</span>
+        <span>React</span>
+        <span>MongoDB</span>
+        <span>PostgreSQL</span>
+        <span>Docker</span>
+        <span>GitHub</span>
+    </div>
+</section>
+
+<!-- INTERNSHIP -->
+
+<section id="internship">
+    <h2>Experience</h2>
+
+    <div class="card">
+        <h3>Software Development Engineer (SDE Intern)</h3>
+        <p><strong>CloudTel Solutions</strong></p>
+        <p>May 2025 – June 2025 | Remote</p>
+
+        <p>
+            • Designed and developed a full-stack application using the FARM stack (FastAPI, React, MongoDB). <br>
+            • Containerized the application using Docker for efficient and scalable deployment. <br>
+            • Built and tested RESTful APIs using FastAPI and Postman. <br>
+            • Used GitHub for version control and collaborated effectively within a team environment.
+        </p>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects">
+        <div class="card">
+            <h3>E-Commerce Website</h3>
+            <p>Django-based app with authentication and cart.</p>
+        </div>
+
+        <div class="card">
+            <h3>FARM Stack App</h3>
+            <p>FastAPI + React + MongoDB full-stack project.</p>
+        </div>
+
+        <div class="card">
+            <h3>Python API</h3>
+            <p>FastAPI REST APIs with JWT authentication.</p>
+        </div>
+
+        <div class="card">
+            <h3>Travel System</h3>
+            <p>Java app for managing bookings and users.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: saraswathik729@gmail.com</p>
+    <p>
+        <a href="https://github.com/Saraswathi-Kalirajan" target="_blank">GitHub</a> |
+        <a href="https://linkedin.com/in/saraswathi-kalirajan" target="_blank">LinkedIn</a>
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Saraswathi Kalirajan</p>
+</footer>
+
+</body>
+</html>
